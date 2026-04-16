@@ -1,0 +1,10 @@
+2026-04-16 21:44:28,713 - INFO - Initializing Binance Configured for Testnet.
+2026-04-16 21:44:29,354 - INFO - Placing MARKET BUY order for 0.001 BTCUSDT.
+2026-04-16 21:44:29,360 - INFO - Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-16 21:44:30,828 - INFO - Order placed successfully: Order ID 13040180529
+2026-04-16 21:44:30,828 - INFO - Order response details: {'orderId': 13040180529, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ2a0b4c97fb341bf8927db9', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776356070639}
+2026-04-16 21:44:31,683 - INFO - Initializing Binance Configured for Testnet.
+2026-04-16 21:44:32,322 - INFO - Placing LIMIT SELL order for 0.001 BTCUSDT.
+2026-04-16 21:44:32,322 - INFO - Order request params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 85000.0, 'timeInForce': 'GTC'}
+2026-04-16 21:44:32,805 - INFO - Order placed successfully: Order ID 13040180619
+2026-04-16 21:44:32,805 - INFO - Order response details: {'orderId': 13040180619, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJe309461f4b39f931bd2016', 'price': '85000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776356072661}
